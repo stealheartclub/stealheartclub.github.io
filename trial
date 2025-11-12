@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Steal Heart Club</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <img src="images/logo.png" alt="Steal Heart Club Logo" class="logo" />
+  </header>
+  <section class="about">
+    <h1>Fan Project Site</h1>
+    <p>STEAL HEART CLUB RANKER</p>
+  </section>
+  <section class="trainees">
+    <h2>Featured Trainees</h2>
+    <div class="card-container">
+      <div class="card"><img src="images/trainee1.jpg" alt=""><p>TRAINEE 1</p></div>
+      <div class="card"><img src="images/trainee2.jpg" alt=""><p>TRAINEE 2</p></div>
+      <div class="card"><img src="images/trainee3.jpg" alt=""><p>TRAINEE 3</p></div>
+      <div class="card"><img src="images/trainee4.jpg" alt=""><p>TRAINEE 4</p></div>
+      <div class="card"><img src="images/trainee5.jpg" alt=""><p>TRAINEE 5</p></div>
+      <div class="card"><img src="images/trainee6.jpg" alt=""><p>TRAINEE 6</p></div>
+    </div>
+  </section>
+  <footer class="footer">
+    <p>Fan project only — not affiliated with any official group.</p>
+    <div class="social-links">
+      <a href="#">X</a>
+      <a href="#">Instagram</a>
+      <a href="#">YouTube</a>
+    </div>
+  </footer>
+</body>
+</html>
